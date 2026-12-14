@@ -4,7 +4,9 @@
 
 *With extensive assistance from GPT-6.2 Astra, GPT-6.3 Astra, and Pharos.*
 
-[**Paper (PDF)**](Strong%20KPZ_Weak_Moments_Polymer_DLPP.pdf) · [Main results](#main-results) · [Comparison with Bou-Rabee et al.](#comparison-with-bou-rabee-yang-and-zhang) · [AI statement](#ai-statement) · [Structure of the proof](#structure-of-the-proof) · [Revisions](#subsequent-revisions)
+[**Paper (PDF)**](Strong%20KPZ_Weak_Moments_Polymer_DLPP.pdf) · [Download PDF](https://raw.githubusercontent.com/hyunggilkwak581-ship-it/Strong-KPZ-Universality/main/Strong%20KPZ_Weak_Moments_Polymer_DLPP.pdf)
+
+[Main results](#main-results) · [Comparison with Bou-Rabee et al.](#comparison-with-bou-rabee-yang-and-zhang) · [AI statement](#ai-statement) · [Structure of the proof](#structure-of-the-proof) · [Revisions](#subsequent-revisions)
 
 ## Main results
 
@@ -23,7 +25,7 @@ where $`\beta>0`$ is fixed. We use the same weights for all pairs of endpoints.
 
 Removing the restriction changes the mean from $`2\mathbb E Z_n^\circ`$ to $`\mathbb E Z_{2n}^\circ`$. In their difference the linear term cancels. How much does this difference tell us about the joint fluctuations as both endpoints vary?
 
-Suppose that $`\mathbb P(|\xi|>u)\le Cu^{-\rho}`$ for $`u\ge1`$, where $`5<\rho\le6`$. In directed last-passage percolation (DLPP) suppose also that the limiting passage time per step on the diagonal is strictly less than $`\operatorname{ess\,sup}\xi`$. Then convergence on the diagonal to the directed landscape is equivalent to
+Suppose that $`\mathbb P(|\xi|>u)\le Cu^{-\rho}`$ for $`u\ge1`$, where $`5<\rho\le6`$. In directed last-passage percolation (DLPP) suppose also that the limiting passage time per step on the diagonal is strictly less than $`\mathrm{ess\,sup}\,\xi`$. Then convergence on the diagonal to the directed landscape is equivalent to
 
 ```math
 \mathbb E Z_{2n}^\circ-2\mathbb E Z_n^\circ
@@ -33,7 +35,7 @@ Suppose that $`\mathbb P(|\xi|>u)\le Cu^{-\rho}`$ for $`u\ge1`$, where $`5<\rho\
 
 for some $`c>0`$, $`\alpha>1/(\rho-2)`$ and all sufficiently large dyadic $n$. The same criterion holds with the left-hand side replaced by $`\mathbb E|Z_n^\circ-\mathbb E Z_n^\circ|`$. When the field converges, each of these quantities is asymptotic to a positive constant times $n^{1/3}$ (Theorem 42.1).
 
-*Convergence of the field.* In Theorem 1.1 we assume that $`\mathbb E|\xi|^p<\infty`$ for every $`0<p<6`$. For the polymer we prove convergence to the directed landscape on the diagonal for each fixed $`\beta>0`$. For DLPP let $f(v)$ be the limiting passage time per step in direction $(v,1-v)$. We obtain convergence for every $`0<v<1`$ such that $`f(v)<\operatorname{ess\,sup}\xi`$. Under the weaker tail bound above, the DLPP conclusion holds for Lebesgue almost every such $v$ (Corollary 1.3).
+*Convergence of the field.* In Theorem 1.1 we assume that $`\mathbb E|\xi|^p<\infty`$ for every $`0<p<6`$. For the polymer we prove convergence to the directed landscape on the diagonal for each fixed $`\beta>0`$. For DLPP let $f(v)$ be the limiting passage time per step in direction $(v,1-v)$. We obtain convergence for every $`0<v<1`$ such that $`f(v)<\mathrm{ess\,sup}\,\xi`$. Under the weaker tail bound above, the DLPP conclusion holds for Lebesgue almost every such $v$ (Corollary 1.3).
 
 More precisely, after centering and scaling, the field converges in distribution to the directed landscape $`\mathcal L`$ of [Dauvergne, Ortmann, and Virág](https://doi.org/10.4310/acta.2022.v229.n2.a1), locally uniformly in $(x,s;y,t)$ with $`s<t`$. The height and transverse scales are of orders $n^{1/3}$ and $n^{2/3}$, respectively. In the same units the centered stationary height at a fixed time, measured from its value at the origin, converges to $`\sqrt{2}B`$, where $B$ is a two-sided standard Brownian motion. For varying initial profiles, the height evolutions converge jointly to coupled KPZ fixed points (Theorem 1.5).
 
@@ -133,10 +135,11 @@ In Figure 1 this probability is $3/4$. [De Luca and Le Doussal](https://doi.org/
 
 For ordered sets $I,J$ of the same size, Cauchy–Binet gives
 
-```math
-\det (AB)_{I,J}
-=\sum_K\det A_{I,K}\det B_{K,J}.
-```
+<div align="center">
+
+$`\displaystyle \det (AB)_{I,J} =\sum_K\det A_{I,K}\det B_{K,J}.`$
+
+</div>
 
 Here the sum is over sets $K$ of the same cardinality as $I$. For a family of disjoint paths, $K$ is the set of occupied columns on the intermediate row. In particular, composition preserves nonnegativity of the minors. This argument applies also to rectangular matrices. The exchange above is the case of two paths in the Lindström–Gessel–Viennot identity, equation (A2) of Mu, Saberi, and Kardar.
 
@@ -170,27 +173,27 @@ In the comparison of products we maximize over paths within each time interval. 
 
 Let $K$ be the last-passage time on a finite network with $P$ admissible paths and write $`Z^\tau`$ for the partition function at inverse temperature $`1/\tau`$. Then
 
-```math
-K\le \tau\log Z^\tau\le K+\tau\log P.
-```
+<div align="center">
+
+$`\displaystyle K\le \tau\log Z^\tau\le K+\tau\log P.`$
+
+</div>
 
 For a fixed network this gives the limit as $`\tau\downarrow0`$. On the lattice $`\log P`$ may grow linearly in the number of rows. To see the effect of summing at a single row $u$ with $`s<u<t`$, write
 
-```math
-\begin{aligned}
-K_{s,t}(i,j)&=\max_k A_k,\\
-A_k&=K_{s,u}(i,k)+K_{u,t}(k,j).
-\end{aligned}
-```
+<div align="center">
+
+$`\displaystyle \begin{aligned} K_{s,t}(i,j)&=\max_k A_k,\\ A_k&=K_{s,u}(i,k)+K_{u,t}(k,j). \end{aligned}`$
+
+</div>
 
 Set $`B_{s,t}(i,j)=\exp K_{s,t}(i,j)`$. If there are $R$ admissible columns on row $u$, then
 
-```math
-\begin{gathered}
-0\le\log\!\left(\sum_k e^{A_k}\right)-\max_k A_k\le\log R,\\
-\sum_k e^{A_k}=(B_{s,u}B_{u,t})(i,j).
-\end{gathered}
-```
+<div align="center">
+
+$`\displaystyle \begin{gathered} 0\le\log\!\left(\sum_k e^{A_k}\right)-\max_k A_k\le\log R,\\ \sum_k e^{A_k}=(B_{s,u}B_{u,t})(i,j). \end{gathered}`$
+
+</div>
 
 For $M$ intervals of lengths $`\ell_1,\ldots,\ell_M`$ the total error is bounded by $`\sum_{i=1}^{M-1}\log(\ell_i+1)`$. For the polymer the product formula is exact. When we apply the comparison to a discontinuous function of the height, we also need to bound the probability of a height in a short interval about the discontinuity.
 
@@ -216,10 +219,11 @@ Proposition 24.2 justifies this choice. One difficulty is that the upper bound o
 
 We first define a height $`S_T`$ and a width $`W_T`$ by probabilities of reaching specified levels at time $T$. A lower bound on stationary differences, obtained by comparison with a random walk, suffices to give $`W_T\le C S_T^2`$. The expected number of weights of absolute value greater than $`S_T`$ in a rectangle of length $T$ and width $`W_T`$ is then at most
 
-```math
-C\frac{T W_T}{S_T^\rho}
-   \le C'\frac{T}{S_T^{\rho-2}}.
-```
+<div align="center">
+
+$`\displaystyle C\frac{T W_T}{S_T^\rho} \le C'\frac{T}{S_T^{\rho-2}}.`$
+
+</div>
 
 The lower bound in $`(*)`$ gives $`S_T\ge c'T^\alpha`$ by comparison with the preceding dyadic time. The resulting upper bound is of order $`T^{1-\alpha(\rho-2)}`$. This is where we use the strict inequality $`\alpha>1/(\rho-2)`$.
 
@@ -259,12 +263,11 @@ Summing the area identity gives the estimate on visits to adjacent columns used 
 
 Write $u,v$ for the two terminal rewards. For fixed contributions $`\ell_a,r_a`$ to the log partition functions through the indicated columns and total mass $`C_a\ge0`$ through the other columns, we have
 
-```math
-\begin{aligned}
-H_a&=\log(e^{\ell_a+u}+e^{r_a+v}+C_a),\\
-\nabla H_a&=(p_a^L,p_a^R).
-\end{aligned}
-```
+<div align="center">
+
+$`\displaystyle \begin{aligned} H_a&=\log(e^{\ell_a+u}+e^{r_a+v}+C_a),\\ \nabla H_a&=(p_a^L,p_a^R). \end{aligned}`$
+
+</div>
 
 Changing the two rewards simultaneously and changing them successively gives a triangle in the $(u,v)$ plane. Its image has signed area equal to the integral of $`J_{ij}`$ over the triangle. The reward factors cancel in the quotient of partition functions. If $`p_i^L p_j^R=0`$, ordering gives $`J_{ij}=0`$.
 
@@ -272,9 +275,11 @@ For DLPP the heights are piecewise affine in $u,v$. The inequality $`K_{iL}+K_{j
 
 Denoting the horizontal triangle at column $k$ of row $t$ by $`\Delta_{t,k}`$, we obtain
 
-```math
-\mathcal T_t=\sum_k\int_{\Delta_{t,k}}J_{ij}\,du\,dv.
-```
+<div align="center">
+
+$`\displaystyle \mathcal T_t=\sum_k\int_{\Delta_{t,k}}J_{ij}\,du\,dv.`$
+
+</div>
 
 The boundary integrals at successive rows cancel. The contribution of the distant boundary tends to zero in expectation. At the initial row the integral of $`x\,dx`$ gives half the difference of the second moments of the centered gaps at separations $r+1$ and $r$, as asserted.
 
@@ -285,25 +290,29 @@ The boundary integrals at successive rows cancel. The contribution of the distan
 
 Let $`\mathcal X_n`$ denote the rescaled field and stationary profile, with $`m_n`$ rows per unit of rescaled time. The measure in (26.1) is of the form
 
-```math
-\mu_n(f)=\sum_t\mathbb E\!\left[
-\mathcal T_t f(\mathcal X_n,t/m_n)\right].
-```
+<div align="center">
+
+$`\displaystyle \mu_n(f)=\sum_t\mathbb E\!\left[ \mathcal T_t f(\mathcal X_n,t/m_n)\right].`$
+
+</div>
 
 In the limit the time coordinate is the first meeting time $`\sigma_{ij}`$ and the marginal law of the field has a density $`\varphi_{ij}`$ with respect to its original law. We condition on the field outside a short time interval about the meeting. Under this conditioning the probability of a meeting in a prescribed rectangle may be arbitrarily small. The comparison in Section 27 gives a common lower bound for the laws of the restricted kernels on a smaller interval, proportional to this probability. The proportionality permits summation over the possible locations of the meeting. Comparing two independent realizations, even for different pairs of starting points, gives $`\varphi_{ij}=\alpha_0`$ for the same constant along the subsequence.
 
 Let $`X_a`$ be the increments of the limiting stationary height over consecutive intervals of lengths $`u_a`$. For their joint characteristic function $`F(u)=\mathbb E\exp(i\sum_a\lambda_a X_a)`$ the area identity now reads
 
-```math
-\partial_{u_a}F=-\alpha_0\lambda_a^2 F,
-\qquad F(0)=1.
-```
+<div align="center">
+
+$`\displaystyle \partial_{u_a}F=-\alpha_0\lambda_a^2 F, \qquad F(0)=1.`$
+
+</div>
 
 Integrating in the lengths gives
 
-```math
-F(u)=\prod_a \exp(-\alpha_0\lambda_a^2u_a).
-```
+<div align="center">
+
+$`\displaystyle F(u)=\prod_a \exp(-\alpha_0\lambda_a^2u_a).`$
+
+</div>
 
 Hence the increments are independent centered Gaussians with variance parameter $`\chi_*=2\alpha_0`$.
 
@@ -318,12 +327,11 @@ To identify the kernel, we evolve Brownian initial profiles with drift, once wit
 
 Write $K$ for the log partition function or the last-passage time. For the four corners of a rectangle of endpoints put
 
-```math
-\begin{aligned}
-d&=K_{11}+K_{22}-K_{12}-K_{21},\\
-g&=K_{11}+K_{22}-K_{\mathrm{disj}},
-\end{aligned}
-```
+<div align="center">
+
+$`\displaystyle \begin{aligned} d&=K_{11}+K_{22}-K_{12}-K_{21},\\ g&=K_{11}+K_{22}-K_{\mathrm{disj}}, \end{aligned}`$
+
+</div>
 
 where $`K_{\mathrm{disj}}`$ is the log partition function or the maximal total energy of disjoint pairs joining the endpoints in order. Both $d$ and $g$ are nonnegative.
 
@@ -331,12 +339,11 @@ For the polymer the determinant identity gives $1-e^{-d}=e^{-g}$. In particular 
 
 Since mixed differences are additive over rectangles and nonnegative, the value at the four outer corners bounds that of every subrectangle. Thus if $`g\ge cS`$ at the outer corners and $`(i_0,j_0)`$ is a fixed corner, we have
 
-```math
-\begin{aligned}
-K(i,j)={}&K(i,j_0)+K(i_0,j)\\
-         &-K(i_0,j_0)+\varepsilon_{ij}.
-\end{aligned}
-```
+<div align="center">
+
+$`\displaystyle \begin{aligned} K(i,j)={}&K(i,j_0)+K(i_0,j)\\ &-K(i_0,j_0)+\varepsilon_{ij}. \end{aligned}`$
+
+</div>
 
 Here $`\varepsilon_{ij}=0`$ in DLPP and $`|\varepsilon_{ij}|\le2e^{-cS}`$ for the polymer when $`cS\ge\log 2`$.
 
@@ -360,55 +367,52 @@ m_h+\lambda_h(y-x)+s_h G(x/w_h,y/w_h).
 
 We choose the centering $`m_h`$, slope $`\lambda_h`$, height $`s_h`$ and width $`w_h`$ by equating four expectations (Definition 32.2). After division of the heights by $S(h)$ we apply two smooth functions $`\phi_1,\phi_2`$ at the column nearest zero and $`\phi_1`$ at each of the columns nearest $`\pm W(h)`$. Their derivatives are nonnegative and supported in disjoint ordered intervals. We shall see why a correction to the slope enters even after subtraction of the tangent plane to the shape.
 
-*Cancellation in an ordered product.* A second motivation from the first author's [work on random matrices](https://arxiv.org/pdf/2610.35808v1#page=44) was the comparison of integrated potentials of Jacobi matrices. There the first variation of the $(j+1)$st diagonal entry has the form $`C_{j+1}-C_j`$, with $`C_0=0`$. The variation of the sum of the first $K$ entries is therefore $`C_K`$. Estimating the absolute value of each variation before summing loses this cancellation.
+*Cancellation in an ordered product.* A second motivation from the first author's [work on random matrices](https://arxiv.org/pdf/2610.35808v1#page=44) was the comparison of integrated potentials of Jacobi matrices. There the first variation of the diagonal entry at index $j+1$ has the form $`C_{j+1}-C_j`$, with $`C_0=0`$. The variation of the sum of the first $K$ entries is therefore $`C_K`$. Estimating the absolute value of each variation before summing loses this cancellation.
 
 <details>
 <summary>Variations of Jacobi coefficients and ordered matrix products</summary>
 
 Let $`q_0,\ldots,q_K`$ be orthonormal polynomials for a normalized moment functional $`\Lambda`$ whose Gram matrix through degree $K$ is positive definite. With $`q_{-1}=0`$, write for $`0\le j<K`$
 
-```math
-xq_j=b_{j+1}q_{j+1}+a_{j+1}q_j+b_jq_{j-1}.
-```
+<div align="center">
+
+$`\displaystyle xq_j=b_{j+1}q_{j+1}+a_{j+1}q_j+b_jq_{j-1}.`$
+
+</div>
 
 Consider the variation $`\Lambda+\epsilon\nu`$ with $`\nu(1)=0`$. A dot denotes differentiation at $`\epsilon=0`$. Differentiating the orthonormality relations gives
 
-```math
-\dot q_j=-\sum_{i<j}\nu(q_iq_j)q_i
--\tfrac12\nu(q_j^2)q_j.
-```
+<div align="center">
+
+$`\displaystyle \dot q_j=-\sum_{i<j}\nu(q_iq_j)q_i -\tfrac12\nu(q_j^2)q_j.`$
+
+</div>
 
 Put $`C_j=b_j\nu(q_{j-1}q_j)`$ for $`j\ge1`$. Substitution in the recurrence gives
 
-```math
-\begin{aligned}
-\dot a_{j+1}
-&=\nu(xq_j^2)+2\Lambda(xq_j\dot q_j)\\
-&=C_{j+1}-C_j,\\
-\sum_{j=1}^K\dot a_j&=C_K.
-\end{aligned}
-```
+<div align="center">
+
+$`\displaystyle \begin{aligned} \dot a_{j+1} &=\nu(xq_j^2)+2\Lambda(xq_j\dot q_j)\\ &=C_{j+1}-C_j,\\ \sum_{j=1}^K\dot a_j&=C_K. \end{aligned}`$
+
+</div>
 
 Similarly, for $`v_j=\nu(q_j^2)`$, comparison of leading coefficients gives $`2\dot b_j=b_j(v_j-v_{j-1})`$. Hence
 
-```math
-\begin{aligned}
-2\sum_{j=1}^K\dot b_j
-&=b_Kv_K-b_1v_0\\
-&\quad+\sum_{j=1}^{K-1}(b_j-b_{j+1})v_j.
-\end{aligned}
-```
+<div align="center">
+
+$`\displaystyle \begin{aligned} 2\sum_{j=1}^K\dot b_j &=b_Kv_K-b_1v_0\\ &\quad+\sum_{j=1}^{K-1}(b_j-b_{j+1})v_j. \end{aligned}`$
+
+</div>
 
 Thus each interior term contains a difference of consecutive coefficients. See [Kwak, Lemma 8.2.1](https://arxiv.org/pdf/2610.35808v1#page=858).
 
 The order of the factors enters in a related way in the [comparison for circular ensembles](https://arxiv.org/pdf/2610.35808v1#page=671). Write $`C_j=e^{\zeta_j}B_j`$ and $`P_{k,j}=B_k\cdots B_{j-1}`$, with $`P_{k,k}=I`$. Then
 
-```math
-\begin{aligned}
-&(C_k\cdots C_m)(B_k\cdots B_m)^{-1}\\
-&\qquad=\prod_{j=k}^m P_{k,j}e^{\zeta_j}P_{k,j}^{-1}.
-\end{aligned}
-```
+<div align="center">
+
+$`\displaystyle \begin{aligned} &(C_k\cdots C_m)(B_k\cdots B_m)^{-1}\\ &\qquad=\prod_{j=k}^m P_{k,j}e^{\zeta_j}P_{k,j}^{-1}. \end{aligned}`$
+
+</div>
 
 The conjugating matrix $`P_{k,j}`$ is known before $`\zeta_j`$ is revealed. Under the localization used there, the centered linear terms have conditional $L^2$ norm $O(j^{-3/2})$ and the corresponding means before centering are $O(j^{-2})$. For bounded predictable conjugations, summing the conditional variances gives an $L^2$ bound of order $k^{-1}$. Summing the individual norms gives only the bound $O(k^{-1/2})$.
 
@@ -416,7 +420,7 @@ In the present problem the matrices may be rectangular. We obtain the required c
 
 </details>
 
-Divide a time interval of length $h$ into $M$ equal intervals. Let $`\mathsf B_i`$ denote the matrix obtained by exponentiating the centered lattice kernel on the $i$th interval. For fixed boundary vectors we have
+Divide a time interval of length $h$ into $M$ equal intervals. Let $`\mathsf B_i`$ denote the matrix obtained by exponentiating the centered lattice kernel on interval $i$. For fixed boundary vectors we have
 
 ```math
 a^{\mathsf T}\mathsf B_1\cdots\mathsf B_M b=\mu_i^{\mathsf T}\mathsf B_i\nu_i,
@@ -443,13 +447,11 @@ The two terms on the left are of different orders in $`\Delta`$. Their sum resto
 
 Take $M$ to be a large power of two and put $t=h/M$. Write $`\mathcal K_t`$ for the compensated lattice kernel in moving coordinates and set $`c=M^{2/3}/w_h`$. For each interval we take independent copies of the corresponding fields and put
 
-```math
-\begin{aligned}
-\log\mathsf B(x,y)&=\mathcal K_t(x,y)-m_h/M\\
-&\quad-\lambda_h(y-x),\\
-\log\mathsf G(x,y)&=s_h M^{-1/3}G(cx,cy).
-\end{aligned}
-```
+<div align="center">
+
+$`\displaystyle \begin{aligned} \log\mathsf B(x,y)&=\mathcal K_t(x,y)-m_h/M\\ &\quad-\lambda_h(y-x),\\ \log\mathsf G(x,y)&=s_h M^{-1/3}G(cx,cy). \end{aligned}`$
+
+</div>
 
 The affine terms add under composition. Both products use counting measure on the same intermediate row lattices. The expansion is an identity for signed measures and requires no bound on the total variation distance between $`P_i`$ and $`R_i`$.
 
@@ -479,17 +481,21 @@ The local factorization obtained from the two-path estimate allows us to couple 
 
 Fix $M$ and a compact spatial window. Write $E=1/N$ for the error to be estimated at duration $h$. On interval $i+1$ we use disjoint strips to obtain, outside an exceptional event, a representation of the form
 
-```math
-\mathsf B(x,y)\simeq\sum_\ell A_\ell(x)e^{Y_\ell}B_\ell(y).
-```
+<div align="center">
+
+$`\displaystyle \mathsf B(x,y)\simeq\sum_\ell A_\ell(x)e^{Y_\ell}B_\ell(y).`$
+
+</div>
 
 The error in the logarithm is $`o(s_h N^{-3})`$. Conditional on the exterior, the profiles $`A_\ell,B_\ell`$ are fixed. We complete the strips independently, so that the finitely many random variables $`Y_\ell`$ are conditionally independent before we restrict to the event on which the approximation holds.
 
 For the two right boundary measures $`\nu^+,\nu^-`$, the corresponding shifts of $`Y_\ell`$ are
 
-```math
-c_\ell^\pm=\log\int B_\ell(y)\,d\nu^\pm(y).
-```
+<div align="center">
+
+$`\displaystyle c_\ell^\pm=\log\int B_\ell(y)\,d\nu^\pm(y).`$
+
+</div>
 
 By the convergence in Proposition 2.1 the differences of the shifts are small in units of $`s_h`$. After adding a small independent noise we couple the shifted variables. On the event of agreement, the normalized logarithms differ by $O(N^{-3})$ uniformly over the retained starting columns. Averaging the indicator of a half-line over thresholds in an interval of length $N^{-3/2}$ gives an error $O(N^{-3/2})=o(E)$.
 
@@ -506,49 +512,49 @@ The expansion in Section 36.2 has four terms through the required order, proport
 
 By summation of the mixed differences we have $`V_{1,M}=\sum_i V_{i,i}+\sum_{i<j}D_{ij}`$. Assign half of each diagonal term to each neighboring pair, retaining a half term at either end. For two consecutive intervals the resulting signed measure is
 
-```math
-\begin{aligned}
-\Delta_{\mathrm{pair}}
-={}&\operatorname{Law}(\mathsf B_1\mathsf B_2)\\
-&-\tfrac12\operatorname{Law}(\mathsf B_1\mathsf G_2)\\
-&-\tfrac12\operatorname{Law}(\mathsf G_1\mathsf B_2),
-\end{aligned}
-```
+<div align="center">
+
+$`\displaystyle \begin{aligned} \Delta_{\mathrm{pair}} ={}&\mathrm{Law}(\mathsf B_1\mathsf B_2)\\ &-\tfrac12\mathrm{Law}(\mathsf B_1\mathsf G_2)\\ &-\tfrac12\mathrm{Law}(\mathsf G_1\mathsf B_2), \end{aligned}`$
+
+</div>
 
 where $`\mathsf B`$ and $`\mathsf G`$ are the lattice and reference factors, respectively. All three products sum over the same intermediate row.
 
 Let $U,V$ be the two reference bridges of variance parameter $1/2$. Then the centered parts of $S=U+V$ and $D=U-V$ are independent standard bridges. For the sum, measured from the level of the maximum, the heat kernel on the positive half-line with killing at zero is
 
-```math
-G_\ell^+(x,y)=g_\ell(x-y)-g_\ell(x+y),
-```
+<div align="center">
+
+$`\displaystyle G_\ell^+(x,y)=g_\ell(x-y)-g_\ell(x+y),`$
+
+</div>
 
 where $`g_\ell`$ is the centered Gaussian density of variance $`\ell`$. To sum over repeated visits to a strip near zero we use the resolvent. With generating variable $`\zeta=e^{-a^2/2}`$ the free kernel contributes the term
 
-```math
-\frac{e^{-a|x-y|}-e^{-a(x+y)}}{a}.
-```
+<div align="center">
+
+$`\displaystyle \frac{e^{-a|x-y|}-e^{-a(x+y)}}{a}.`$
+
+</div>
 
 The odd part in $a$ of this expression is
 
-```math
--2a\,h(a^2;x)h(a^2;y),
-```
+<div align="center">
+
+$`\displaystyle -2a\,h(a^2;x)h(a^2;y),`$
+
+</div>
 
 where $`h(a^2;x)=\sinh(ax)/a`$. Factoring out this rank-one term leaves a function analytic in $u=a^2$, $u'=(a')^2$ and $z$. Assigning degrees $2,2,1$ to $u,u',z$, respectively, the expansion (36.12) for a signed insertion $J$ is
 
-```math
-\begin{aligned}
-\mathcal B_J
-&=(1,z,u+u',z^2)\cdot\mathcal P(J)\\
-&\quad+O_H(\Delta_J r^3),\\
-r^2&=|u|+|u'|+|z|^2 .
-\end{aligned}
-```
+<div align="center">
+
+$`\displaystyle \begin{aligned} \mathcal B_J &=(1,z,u+u',z^2)\cdot\mathcal P(J)\\ &\quad+O_H(\Delta_J r^3),\\ r^2&=|u|+|u'|+|z|^2 . \end{aligned}`$
+
+</div>
 
 Here $`\Delta_J=\max_k\lVert J_k\rVert_\infty`$, $H$ is a cutoff and $`\mathcal P`$ is linear. When $`\mathcal P(J)=0`$, the normalized bridge estimate for comparable side lengths of order $d$ is $`O_H(\Delta_J d^{-3})`$ under the endpoint and increment restrictions of Section 36.
 
-For example, take the unmarked weights $`A_k=0`$ for $`k\ge2`$ and put $`J_2=\operatorname{sgn}(D(2)-D(0))`$, $`J_k=0`$ otherwise. By symmetry the three even coefficients vanish. The linear coefficient is positive and for a choice of endpoints the normalized expression is at least $c d^{-2}$. Thus cancellation of the even coefficients alone would not suffice. Sections 37 and 38 estimate the errors in passing from the independent bridges to the exterior profiles, including the contribution from changes of the maximizing starting point.
+For example, take the unmarked weights $`A_k=0`$ for $`k\ge2`$ and put $`J_2=\mathrm{sgn}(D(2)-D(0))`$, $`J_k=0`$ otherwise. By symmetry the three even coefficients vanish. The linear coefficient is positive and for a choice of endpoints the normalized expression is at least $c d^{-2}$. Thus cancellation of the even coefficients alone would not suffice. Sections 37 and 38 estimate the errors in passing from the independent bridges to the exterior profiles, including the contribution from changes of the maximizing starting point.
 
 </details>
 
@@ -565,73 +571,63 @@ Suppose along a sequence of starting times $`H_*`$ that the comparison first fai
 
 Write $`\mathbf C(J)`$ for the vector of the four smooth responses to an insertion $J$, and $`\mathcal T(J)`$ for its response to the fifth test. For $`H=M^{\kappa_1}`$ with $`\kappa_1>0`$ small, the bridge comparison gives
 
-```math
-\begin{aligned}
-\mathcal P(J)=0\ \Longrightarrow\quad
-&\lVert\mathbf C(J)\rVert+|\mathcal T(J)|\\
-&\quad\le C H^C M^{-2\theta/3}\Delta_J .
-\end{aligned}
-```
+<div align="center">
+
+$`\displaystyle \begin{aligned} \mathcal P(J)=0\ \Longrightarrow\quad &\lVert\mathbf C(J)\rVert+|\mathcal T(J)|\\ &\quad\le C H^C M^{-2\theta/3}\Delta_J . \end{aligned}`$
+
+</div>
 
 The map $`\mathcal P`$ is the same in all five applications because the unmarked weights $`A_k`$ are the same. Denote the insertion for the adjacent difference after normalization by $`J_*`$ and those for the four changes of the reference landscape by $`J_1,\ldots,J_4`$. For $`E'=C_\delta M^\delta E`$ we have
 
-```math
-\begin{aligned}
-V_{1,M}/E'&=\mathcal T(J_*)\\
-&\quad+O_H(M^{-1/3})+o_M(1)
-\end{aligned}
-```
+<div align="center">
+
+$`\displaystyle \begin{aligned} V_{1,M}/E'&=\mathcal T(J_*)\\ &\quad+O_H(M^{-1/3})+o_M(1) \end{aligned}`$
+
+</div>
 
 for the fifth test, and the analogous statements for the four smooth functions. Here $`o_M(1)`$ tends to zero as $`N\to\infty`$ with $M$ fixed. For the smooth functions, matching expectations gives $`V_{1,M}=o_M(E)`$.
 
 To see the inverse bound, put $S=S(h)$, $W=W(h)$ and $`r=W/w_h`$. Let $`J_1^{\rm fit},\ldots,J_4^{\rm fit}`$ denote the columns of the Jacobian of the four reference expectations with respect to $(a,d,c,e)$, where
 
-```math
-\begin{aligned}
-a&=m_h/S,\qquad &d&=s_h/S,\\
-c&=\lambda_h W/S, &e&=d r^2.
-\end{aligned}
-```
+<div align="center">
+
+$`\displaystyle \begin{aligned} a&=m_h/S,\qquad &d&=s_h/S,\\ c&=\lambda_h W/S, &e&=d r^2. \end{aligned}`$
+
+</div>
 
 The two functions at the central column distinguish the shift and the scale. Once these have been determined, the two other columns distinguish the linear and quadratic terms in the displacement. The leading columns for the four changes of the landscape, after factoring out $d$, are
 
-```math
-\begin{aligned}
-&J_1^{\rm fit},\quad 2(J_2^{\rm fit}+r^2J_4^{\rm fit}),\\
-&2(J_2^{\rm fit}/3-r^2J_4^{\rm fit}),\quad -2rJ_3^{\rm fit}.
-\end{aligned}
-```
+<div align="center">
+
+$`\displaystyle \begin{aligned} &J_1^{\rm fit},\quad 2(J_2^{\rm fit}+r^2J_4^{\rm fit}),\\ &2(J_2^{\rm fit}/3-r^2J_4^{\rm fit}),\quad -2rJ_3^{\rm fit}. \end{aligned}`$
+
+</div>
 
 The absolute determinant of the change of columns, including the factor $d$, is $32d^4r^3/3$. Both $d$ and $r$ are bounded above and away from zero. The error in passing to the matrix $`C_{\rm fit}`$ with columns $`\mathbf C(J_r)`$ preserves the uniform inverse bound for sufficiently large $M$.
 
 It follows that the vectors $`\mathcal P(J_r)`$ span $`\mathbb R^4`$. Indeed, if a linear combination with coefficient vector of norm one were zero, the bridge estimate would give an arbitrarily small norm for the same combination of the columns of $`C_{\rm fit}`$. This contradicts the inverse bound. Choose $`b^*`$ so that
 
-```math
-\begin{gathered}
-J^\circ=J_*-\sum_{r=1}^4 b_r^*J_r,\\
-\mathcal P(J^\circ)=0.
-\end{gathered}
-```
+<div align="center">
+
+$`\displaystyle \begin{gathered} J^\circ=J_*-\sum_{r=1}^4 b_r^*J_r,\\ \mathcal P(J^\circ)=0. \end{gathered}`$
+
+</div>
 
 We have $`C_{\rm fit}b^*=\mathbf C(J_*)-\mathbf C(J^\circ)`$. The four equalities of expectations bound the first term and the bridge estimate bounds the second. Applying the inverse bound and absorbing the term proportional to $`\lVert b^*\rVert`$ gives a bound on $`b^*`$. Since the four values $`\mathcal T(J_r)`$ are bounded, we may use the same bridge estimate in
 
-```math
-\begin{aligned}
-\mathcal T(J_*)&=\mathcal T(J^\circ)\\
-&\quad+\sum_{r=1}^4 b_r^*\mathcal T(J_r).
-\end{aligned}
-```
+<div align="center">
+
+$`\displaystyle \begin{aligned} \mathcal T(J_*)&=\mathcal T(J^\circ)\\ &\quad+\sum_{r=1}^4 b_r^*\mathcal T(J_r). \end{aligned}`$
+
+</div>
 
 Combining the resulting estimate with the lower bound for the fifth test gives, for some $`\theta>0`$,
 
-```math
-\begin{aligned}
-\frac{b_*}{2}
-&\le \liminf_{N\to\infty}\frac{|V_{1,M}|}{E}\\
-&\le \limsup_{N\to\infty}\frac{|V_{1,M}|}{E}
-\le C C_\delta M^{\delta-\theta/4}.
-\end{aligned}
-```
+<div align="center">
+
+$`\displaystyle \begin{aligned} \frac{b_*}{2} &\le \liminf_{N\to\infty}\frac{|V_{1,M}|}{E}\\ &\le \limsup_{N\to\infty}\frac{|V_{1,M}|}{E} \le C C_\delta M^{\delta-\theta/4}. \end{aligned}`$
+
+</div>
 
 For $`0<\delta<\theta/8`$ we can choose $M$ so large that the right hand side is less than $`b_*/2`$. Taking the limit in $N$ for this fixed $M$ gives the contradiction.
 
@@ -664,31 +660,29 @@ s_\infty=(\chi^2\Gamma)^{1/3}.
 
 In the units $S(h),W(h)$ of Proposition 2.1, let $`\chi_*`$ be the variance parameter of the stationary profile in a subsequential limit. The limiting kernel has the law of
 
-```math
-\chi_*^{2/3}\mathcal L\left(
-  \frac{x}{2\chi_*^{1/3}},s;
-  \frac{y}{2\chi_*^{1/3}},t
-\right).
-```
+<div align="center">
+
+$`\displaystyle \chi_*^{2/3}\mathcal L\left( \frac{x}{2\chi_*^{1/3}},s; \frac{y}{2\chi_*^{1/3}},t \right).`$
+
+</div>
 
 By Proposition 2.2, along this subsequence,
 
-```math
-\begin{aligned}
-\frac{s_\infty h^{1/3}}{S(h)}&\to\chi_*^{2/3},\\
-\frac{w_\infty h^{2/3}}{W(h)}&\to2\chi_*^{1/3}.
-\end{aligned}
-```
+<div align="center">
+
+$`\displaystyle \begin{aligned} \frac{s_\infty h^{1/3}}{S(h)}&\to\chi_*^{2/3},\\ \frac{w_\infty h^{2/3}}{W(h)}&\to2\chi_*^{1/3}. \end{aligned}`$
+
+</div>
 
 Divide the square of the first ratio by the second. Since $W(h)=S(h)^2$, the quotient is $`s_\infty^2/w_\infty`$ for every $h$. It follows that $`\chi_*=2s_\infty^2/w_\infty`$ for every subsequential limit. Uniform integrability of the squared normalized stationary differences gives $`\chi=\chi_*`$.
 
 By the choice of $a(h)$ and the first limit above,
 
-```math
-\frac{Q(a(h))}{a(h)^2}
-=\frac{S(h)^3}{h}
-\longrightarrow\frac{s_\infty^3}{\chi_*^2}.
-```
+<div align="center">
+
+$`\displaystyle \frac{Q(a(h))}{a(h)^2} =\frac{S(h)^3}{h} \longrightarrow\frac{s_\infty^3}{\chi_*^2}.`$
+
+</div>
 
 Monotonicity extends this limit to real $`h\to\infty`$. Every sufficiently small $`a>0`$ occurs by setting $h=1/(aQ(a))$. Proposition 2.1 gives $`q(\pm a)/Q(a)\to1`$, whence $`\Gamma=s_\infty^3/\chi_*^2`$.
 
