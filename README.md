@@ -29,8 +29,7 @@ Suppose that $`\mathbb P(|\xi|>u)\le Cu^{-\rho}`$ for $`u\ge1`$, where $`5<\rho\
 
 ```math
 \mathbb E Z_{2n}^\circ-2\mathbb E Z_n^\circ
-   \ge c n^\alpha
-\tag{*}
+   \ge c n^\alpha\qquad (\ast)
 ```
 
 for some $`c>0`$, $`\alpha>1/(\rho-2)`$ and all sufficiently large dyadic $n$. The same criterion holds with the left-hand side replaced by $`\mathbb E|Z_n^\circ-\mathbb E Z_n^\circ|`$. When the field converges, each of these quantities is asymptotic to a positive constant times $n^{1/3}$ (Theorem 42.1).
