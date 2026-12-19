@@ -4,7 +4,7 @@
 
 This paper studies convergence to the directed landscape for directed polymers at fixed positive temperature and for directed last-passage percolation.
 
-[**AI statement**](#ai-statement) · [Paper (PDF)](Strong%20KPZ_Weak_Moments_Polymer_DLPP.pdf) · [Download PDF](Strong%20KPZ_Weak_Moments_Polymer_DLPP.pdf?raw=true) · [Main results](#models-and-main-results) · [Structure of the proof](#structure-of-the-proof) · [Citation](#citation)
+[**AI statement**](#ai-statement) · [Paper (PDF)](Polymer_DLPP.pdf) · [Download PDF](Polymer_DLPP.pdf?raw=true) · [Main results](#models-and-main-results) · [Related work](#related-work) · [Structure of the proof](#structure-of-the-proof) · [Citation](#citation)
 
 ## AI statement
 
@@ -14,7 +14,7 @@ This paper studies convergence to the directed landscape for directed polymers a
 
 We first worked with GPT-6.2 Astra and Pharos on directed polymers in the intermediate disorder regime. The results of this investigation will appear separately in joint work of Yuxuan Zong with collaborators. We then used GPT-6.3 Astra in Persistent mode to study strong KPZ universality for directed polymers at fixed inverse temperature $`\beta>0`$.
 
-The [AI statement on page 7 of the paper](Strong%20KPZ_Weak_Moments_Polymer_DLPP.pdf#page=7) describes our contributions and our position on credit and authorship. We summarize three questions from our prompts and indicate where they arise in the argument.
+The [AI statement on page 7 of the paper](Polymer_DLPP.pdf#page=7) describes our contributions and our position on credit and authorship. We summarize three questions from our prompts and indicate where they arise in the argument.
 
 **Comparison of transfer matrix products.** The work of [Mu, Saberi, and Kardar](https://arxiv.org/abs/2608.03730) on mutually avoiding polymers led us to ask how the same product of transfer matrices acts on different initial profiles. Drawing on [Kwak’s comparison of matrix products for circular ensembles](https://arxiv.org/pdf/2610.35808v1#page=671), we asked whether cancellations between terms of different orders could be used to compare the polymer with an integrable model without an exact formula for the distribution of the free energy.
 
@@ -59,6 +59,12 @@ for some $`c>0`$, $`\alpha>1/(\rho-2)`$ and all sufficiently large dyadic $n$. T
 More precisely, after centering and scaling, the field converges in distribution to the directed landscape $`\mathcal L`$ of [Dauvergne, Ortmann, and Virág](https://doi.org/10.4310/acta.2022.v229.n2.a1), locally uniformly in $(x,s;y,t)$ with $`s<t`$. The height and transverse scales are of orders $n^{1/3}$ and $n^{2/3}$, respectively. In the same units the centered stationary height at a fixed time, measured from its value at the origin, converges to $`\sqrt{2}B`$, where $B$ is a two-sided standard Brownian motion. For varying initial profiles, the height evolutions converge jointly to coupled KPZ fixed points (Theorem 1.5).
 
 ## Related work
+
+### Directed polymers
+
+In Chapters 5 and 6 of his Saint-Flour lectures, [*Directed Polymers in Random Environments*](https://doi.org/10.1007/978-3-319-50487-2) (2017), Francis Comets discusses localization and its relation to strong disorder. Nikos Zygouras surveys the transition between weak and strong disorder in [*Directed polymers in a random environment: A review of the phase transitions*](https://doi.org/10.1016/j.spa.2024.104431) (2024).
+
+### Last-passage percolation
 
 For last-passage percolation with bounded weights, Theorem 1.1 of [*Strong KPZ universality for last-passage percolation*](https://github.com/nitromannitol/KPZ-universality/blob/da25e8f9c4893f5211330b84a2c29365deeadd5c/lpp/paper.pdf) (16 December 2026) assumes that the distribution function is log-concave and that the density belongs to $`L^{1+\epsilon}`$ for some $`\epsilon>0`$. It asserts convergence in every interior direction, local Hölder continuity of $f''$ and a positive lower bound on $-f''$ on compact subintervals of $(0,1)$. Sections 11–14 use a comparison of expected maxima for stationary and Brownian profiles to determine the curvature and the scaling constants before identifying the limiting field.
 
