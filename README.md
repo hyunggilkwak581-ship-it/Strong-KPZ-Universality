@@ -4,25 +4,17 @@
 
 This paper studies convergence to the directed landscape for directed polymers at fixed positive temperature and for directed last-passage percolation.
 
-[**AI statement**](#ai-statement) · [**Credit and authorship**](#credit-and-authorship) · [Paper (PDF)](Strong%20KPZ_Weak_Moments_Polymer_DLPP.pdf) · [Download PDF](Strong%20KPZ_Weak_Moments_Polymer_DLPP.pdf?raw=true) · [Main results](#models-and-main-results) · [Structure of the proof](#structure-of-the-proof) · [Citation](#citation)
-
-*Acknowledgements.* We thank Dangzheng Liu for pointing out the relation between the growth recursions for directed polymers and directed last-passage percolation, in particular the approximation of $`|u|/2`$ by $`\beta^{-1}\log\cosh(\beta u/2)`$ as $`\beta\to\infty`$.
+[**AI statement**](#ai-statement) · [Paper (PDF)](Strong%20KPZ_Weak_Moments_Polymer_DLPP.pdf) · [Download PDF](Strong%20KPZ_Weak_Moments_Polymer_DLPP.pdf?raw=true) · [Main results](#models-and-main-results) · [Structure of the proof](#structure-of-the-proof) · [Citation](#citation)
 
 ## AI statement
 
 > **Only AI models have checked the proofs.** Hyung-Gil Kwak and Yuxuan Zong formulated the [questions below](#questions-we-put-to-the-models) and directed the investigation. AI models developed substantial parts of the proofs, drafted much of the manuscript and helped prepare this README.
 
-### Credit and authorship
-
-We respect and share the view expressed by many in the KPZ community that mathematical credit should reflect what each person has contributed. Formulating a question, finding an argument, checking it and explaining why it works are distinct contributions. Each deserves recognition in its own right.
-
-We believe that authorship entails understanding the arguments in a paper and being prepared to explain and defend them. Neither of us has verified the proofs in this manuscript. We take responsibility for the account of our contributions given here and for circulating the manuscript. We claim neither authorship of the proofs nor priority for resolving the conjecture.
-
 ### Questions we put to the models
 
 We first worked with GPT-6.2 Astra and Pharos on directed polymers in the intermediate disorder regime. The results of this investigation will appear separately in joint work of Yuxuan Zong with collaborators. We then used GPT-6.3 Astra in Persistent mode to study strong KPZ universality for directed polymers at fixed inverse temperature $`\beta>0`$.
 
-We summarize three questions from our prompts and indicate where they arise in the argument. See also the [AI statement on page 7 of the paper](Strong%20KPZ_Weak_Moments_Polymer_DLPP.pdf#page=7).
+The [AI statement on page 7 of the paper](Strong%20KPZ_Weak_Moments_Polymer_DLPP.pdf#page=7) describes our contributions and our position on credit and authorship. We summarize three questions from our prompts and indicate where they arise in the argument.
 
 **Comparison of transfer matrix products.** The work of [Mu, Saberi, and Kardar](https://arxiv.org/abs/2608.03730) on mutually avoiding polymers led us to ask how the same product of transfer matrices acts on different initial profiles. Drawing on [Kwak’s comparison of matrix products for circular ensembles](https://arxiv.org/pdf/2610.35808v1#page=671), we asked whether cancellations between terms of different orders could be used to compare the polymer with an integrable model without an exact formula for the distribution of the free energy.
 
@@ -715,7 +707,7 @@ The arguments for Propositions 2.1 and 2.2 conclude in Sections 29 and 39, respe
 
 ## Correspondence
 
-We welcome comments and corrections. Please also let us know of independent proofs, verifications or expositions so that we can acknowledge and cite them directly.
+We welcome comments, corrections and references to independent proofs or expositions.
 
 - [Hyung-Gil Kwak](mailto:hyunggilkwak581@gmail.com)
 - [Yuxuan Zong](mailto:yxzong25@stu.pku.edu.cn), School of Mathematical Sciences, Peking University, Beijing, China
