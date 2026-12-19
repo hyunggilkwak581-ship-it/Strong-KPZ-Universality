@@ -1,14 +1,42 @@
 # Strong KPZ universality for directed polymers and last-passage percolation
 
-**Hyung-Gil Kwak and Yuxuan Zong**
+*19 December 2026*
 
-*With extensive assistance from GPT-6.2 Astra, GPT-6.3 Astra, and Pharos.*
+This paper studies convergence to the directed landscape for directed polymers at fixed positive temperature and for directed last-passage percolation.
 
-[**Paper (PDF)**](Strong%20KPZ_Weak_Moments_Polymer_DLPP.pdf) · [Download PDF](https://raw.githubusercontent.com/hyunggilkwak581-ship-it/Strong-KPZ-Universality/main/Strong%20KPZ_Weak_Moments_Polymer_DLPP.pdf)
+[**AI statement**](#ai-statement) · [**Credit and authorship**](#credit-and-authorship) · [Paper (PDF)](Strong%20KPZ_Weak_Moments_Polymer_DLPP.pdf) · [Download PDF](Strong%20KPZ_Weak_Moments_Polymer_DLPP.pdf?raw=true) · [Main results](#models-and-main-results) · [Structure of the proof](#structure-of-the-proof) · [Citation](#citation)
 
-[Main results](#main-results) · [Comparison with Bou-Rabee et al.](#comparison-with-bou-rabee-yang-and-zhang) · [AI statement](#ai-statement) · [Structure of the proof](#structure-of-the-proof) · [Revisions](#subsequent-revisions)
+*Acknowledgements.* We thank Dangzheng Liu for pointing out the relation between the growth recursions for directed polymers and directed last-passage percolation, in particular the approximation of $`|u|/2`$ by $`\beta^{-1}\log\cosh(\beta u/2)`$ as $`\beta\to\infty`$.
 
-## Main results
+## AI statement
+
+> **Only AI models have checked the proofs.** Hyung-Gil Kwak and Yuxuan Zong formulated the [questions below](#questions-we-put-to-the-models) and directed the investigation. AI models developed substantial parts of the proofs, drafted much of the manuscript and helped prepare this README.
+
+### Credit and authorship
+
+We respect and share the view expressed by many in the KPZ community that mathematical credit should reflect what each person has contributed. Formulating a question, finding an argument, checking it and explaining why it works are distinct contributions. Each deserves recognition in its own right.
+
+We believe that authorship entails understanding the arguments in a paper and being prepared to explain and defend them. Neither of us has verified the proofs in this manuscript. We take responsibility for the account of our contributions given here and for circulating the manuscript. We claim neither authorship of the proofs nor priority for resolving the conjecture.
+
+### Questions we put to the models
+
+We first worked with GPT-6.2 Astra and Pharos on directed polymers in the intermediate disorder regime. The results of this investigation will appear separately in joint work of Yuxuan Zong with collaborators. We then used GPT-6.3 Astra in Persistent mode to study strong KPZ universality for directed polymers at fixed inverse temperature $`\beta>0`$.
+
+We summarize three questions from our prompts and indicate where they arise in the argument. See also the [AI statement on page 7 of the paper](Strong%20KPZ_Weak_Moments_Polymer_DLPP.pdf#page=7).
+
+**Comparison of transfer matrix products.** The work of [Mu, Saberi, and Kardar](https://arxiv.org/abs/2608.03730) on mutually avoiding polymers led us to ask how the same product of transfer matrices acts on different initial profiles. Drawing on [Kwak’s comparison of matrix products for circular ensembles](https://arxiv.org/pdf/2610.35808v1#page=671), we asked whether cancellations between terms of different orders could be used to compare the polymer with an integrable model without an exact formula for the distribution of the free energy.
+
+The [example in Section 2](#comparison-of-products) illustrates why the order of summation matters. On three successive intervals, a quadratic term and a cubic term in the differences of the kernel distributions combine to restore the lattice distribution on the middle interval. The independent weights on this interval are used to couple two boundary profiles in the argument for [(35.14)](#separated-and-adjacent-intervals).
+
+**Intersections of polymer paths.** The replica Bethe ansatz calculations of [Kardar](https://doi.org/10.1016/0550-3213%2887%2990203-3) and [Emig and Kardar](https://arxiv.org/abs/cond-mat/0101247) suggested a second question. Could one study the interaction between replicas by estimating intersections of paths in the same environment?
+
+Even the mean of the partition function may be infinite under the hypotheses of the paper. Section 11 uses path probabilities conditional on the environment. The [probability that two independent polymer bridges do not meet](#two-paths-in-the-same-environment), given by (7.1), appears as a factor in the [Jacobian in (11.7)](#the-stationary-profile). This is where the geometry of two paths enters the calculation of stationary height fluctuations.
+
+**Passage to zero temperature.** We asked which estimates for polymers extend to last-passage percolation. The growth recursion studied by [Liu, Luo, Wu, and Zong](https://arxiv.org/abs/2609.08308) led us to suggest approximating the maximum of two heights by the smooth function in the polymer recursion.
+
+The [error bound](#the-passage-to-zero-temperature) over $n$ rows is $`n\beta^{-1}\log 2`$, too large on the scale $`n^{1/3}`$ at fixed $`\beta`$. Section 3.1 takes the zero-temperature limit on a finite network. In (32.13) the maximum is taken within each time interval and the sum only over the positions at the intermediate rows.
+
+## Models and main results
 
 Let $`(\xi_z)_{z\in\mathbb Z^2}`$ be independent copies of a nonconstant real random variable $`\xi`$. For an up-right path $`\pi`$ write $`E(\pi)`$ for the sum of the weights along $`\pi`$, excluding the last vertex. For $`x\le y`$ coordinatewise we consider the last-passage time and the polymer free energy
 
@@ -25,42 +53,31 @@ where $`\beta>0`$ is fixed. We use the same weights for all pairs of endpoints.
 
 Removing the restriction changes the mean from $`2\mathbb E Z_n^\circ`$ to $`\mathbb E Z_{2n}^\circ`$. In their difference the linear term cancels. How much does this difference tell us about the joint fluctuations as both endpoints vary?
 
-Suppose that $`\mathbb P(|\xi|>u)\le Cu^{-\rho}`$ for $`u\ge1`$, where $`5<\rho\le6`$. In directed last-passage percolation (DLPP) suppose also that the limiting passage time per step on the diagonal is strictly less than $`\mathrm{ess\,sup}\,\xi`$. Then convergence on the diagonal to the directed landscape is equivalent to
+Suppose that $`\mathbb P(|\xi|>u)\le Cu^{-\rho}`$ for $`u\ge1`$, where $`5<\rho\le6`$. In directed last-passage percolation (DLPP) suppose also that the limiting passage time per step on the diagonal is strictly less than $`\mathrm{ess\,sup}\,\xi`$. Theorem 42.1 asserts that convergence on the diagonal to the directed landscape is equivalent to
 
 ```math
 \mathbb E Z_{2n}^\circ-2\mathbb E Z_n^\circ
    \ge c n^\alpha\qquad (\ast)
 ```
 
-for some $`c>0`$, $`\alpha>1/(\rho-2)`$ and all sufficiently large dyadic $n$. The same criterion holds with the left-hand side replaced by $`\mathbb E|Z_n^\circ-\mathbb E Z_n^\circ|`$. When the field converges, each of these quantities is asymptotic to a positive constant times $n^{1/3}$ (Theorem 42.1).
+for some $`c>0`$, $`\alpha>1/(\rho-2)`$ and all sufficiently large dyadic $n$. The same criterion holds with the left-hand side replaced by $`\mathbb E|Z_n^\circ-\mathbb E Z_n^\circ|`$. When the field converges, each of these quantities is asymptotic to a positive constant times $n^{1/3}$.
 
-*Convergence of the field.* In Theorem 1.1 we assume that $`\mathbb E|\xi|^p<\infty`$ for every $`0<p<6`$. For the polymer we prove convergence to the directed landscape on the diagonal for each fixed $`\beta>0`$. For DLPP let $f(v)$ be the limiting passage time per step in direction $(v,1-v)$. We obtain convergence for every $`0<v<1`$ such that $`f(v)<\mathrm{ess\,sup}\,\xi`$. Under the weaker tail bound above, the DLPP conclusion holds for Lebesgue almost every such $v$ (Corollary 1.3).
+*Convergence of the field.* Suppose that $`\mathbb E|\xi|^p<\infty`$ for every $`0<p<6`$. For the polymer, Theorem 1.1 asserts convergence to the directed landscape on the diagonal for each fixed $`\beta>0`$. For DLPP let $f(v)$ be the limiting passage time per step in direction $(v,1-v)$. The same theorem asserts convergence for every $`0<v<1`$ such that $`f(v)<\mathrm{ess\,sup}\,\xi`$. Under the weaker tail bound above, the DLPP conclusion holds for Lebesgue almost every such $v$ (Corollary 1.3).
 
 More precisely, after centering and scaling, the field converges in distribution to the directed landscape $`\mathcal L`$ of [Dauvergne, Ortmann, and Virág](https://doi.org/10.4310/acta.2022.v229.n2.a1), locally uniformly in $(x,s;y,t)$ with $`s<t`$. The height and transverse scales are of orders $n^{1/3}$ and $n^{2/3}$, respectively. In the same units the centered stationary height at a fixed time, measured from its value at the origin, converges to $`\sqrt{2}B`$, where $B$ is a two-sided standard Brownian motion. For varying initial profiles, the height evolutions converge jointly to coupled KPZ fixed points (Theorem 1.5).
 
-## Comparison with Bou-Rabee, Yang, and Zhang
+## Related work
 
-For DLPP, [Bou-Rabee, Yang, and L. Zhang](https://github.com/nitromannitol/KPZ-universality#last-passage-percolation) prove convergence in every interior direction when the distribution of $`\xi`$ is supported on a bounded interval, its distribution function is log-concave and it has a density in $`L^{1+\epsilon}`$ for some $`\epsilon>0`$. They also show that $f''$ is locally Hölder continuous and that $-f''$ is bounded away from zero on compact subintervals of $(0,1)$. Our assumptions allow atoms and unbounded weights. Our conclusion about curvature is at the prescribed direction.
+For last-passage percolation with bounded weights, Theorem 1.1 of [*Strong KPZ universality for last-passage percolation*](https://github.com/nitromannitol/KPZ-universality/blob/da25e8f9c4893f5211330b84a2c29365deeadd5c/lpp/paper.pdf) (16 December 2026) assumes that the distribution function is log-concave and that the density belongs to $`L^{1+\epsilon}`$ for some $`\epsilon>0`$. It asserts convergence in every interior direction, local Hölder continuity of $f''$ and a positive lower bound on $-f''$ on compact subintervals of $(0,1)$. Sections 11–14 use a comparison of expected maxima for stationary and Brownian profiles to determine the curvature and the scaling constants before identifying the limiting field.
 
-Both arguments use stationary height differences and the geometry of pairs of paths. The distinction concerns the determination of the scaling constants. In [Sections 11–14 of their paper](https://github.com/nitromannitol/KPZ-universality/blob/9aca1be050057736c12b6775428fd49283b73e7e/lpp/paper.pdf), Bou-Rabee, Yang, and Zhang estimate the error in replacing the stationary profile by Brownian motion in expectations of maxima on the lattice. They obtain the curvature of the shape and the scaling constants before identifying the limiting field.
+Here Proposition 2.1 identifies the limiting stationary profile as Brownian motion and the limiting field up to a change of scale that may depend on the subsequence. Proposition 2.2 concerns the [convergence of the scaling constants](#convergence-of-the-scaling-constants). The conclusion about curvature in Theorem 1.1 is at the prescribed direction.
 
-In our argument the stationary profile is first identified as Brownian motion in a subsequential limit. This determines the law of the limiting field up to a rescaling which may still depend on the subsequence. We then compare products of independent kernels. The resulting errors are summable over successive doublings of the duration and give the [convergence of the scaling constants](#convergence-of-the-scaling-constants).
-
-## AI statement
-
-We began with directed polymers in the intermediate disorder regime, in which the inverse temperature tends to zero with the length of the polymer. We worked on this problem with GPT-6.2 Astra and Pharos. The results will appear separately in joint work of Yuxuan Zong with collaborators. We then used GPT-6.3 Astra in Persistent mode to study strong KPZ universality at fixed inverse temperature.
-
-In our prompts we proposed studying the action of a product of transfer matrices on different initial profiles. We were led to this formulation by the work of Mu, Saberi, and Kardar on mutually avoiding polymers and by the first author's work on stochastic operators. We asked whether cancellations between different orders in the expansion of a product would permit comparison with an integrable model without an exact formula for the distribution of the free energy. We also suggested expressing the interaction between replicas in the Bethe ansatz calculation in terms of intersections of paths in a common environment.
-
-After obtaining the polymer results we turned to DLPP. The growth recursion studied by [Liu, Luo, Wu, and Zong](https://arxiv.org/abs/2609.08308) led us to suggest approximating the maximum of two heights by the smooth function in the polymer recursion. We explain [below](#the-passage-to-zero-temperature) where this approximation is useful and which path identities hold at zero temperature.
-
-In the course of these investigations we used the models extensively to develop the proofs, check individual estimates and revise successive drafts of the manuscript. We take responsibility for the statements and proofs in the paper and for any errors.
-
-*Acknowledgement.* We thank Dangzheng Liu for pointing out the relation between the two growth recursions, in particular the approximation of $`|u|/2`$ by $`\beta^{-1}\log\cosh(\beta u/2)`$ as $`\beta\to\infty`$.
+The study [*The directed landscape for last-passage percolation with general vertex weights*](https://github.com/nitromannitol/KPZ-universality/blob/03678af5ccfd8534f85d65e880a67eff2eee708a/lpp-general/paper.pdf) (18 December 2026) also considers distributions with atoms and some unbounded distributions. Both texts are AI-generated and unverified. The AI agents were run by A. Bou-Rabee, Z. Yang and L. Zhang. See the [bibliographic information](https://github.com/nitromannitol/KPZ-universality#how-to-cite-these-texts).
 
 ## Structure of the proof
 
-We give the argument for the two models together. We first determine the scales on which to take subsequential limits and identify the limiting kernel and the stationary height function on these scales (Proposition 2.1). We then show that the constants in the space and height normalizations converge (Proposition 2.2). We describe the two uses of products of transfer matrices in this argument.
+- **What determines the stationary profile in a subsequential limit?** The argument for Proposition 2.1 uses the [area identity](#the-stationary-profile) of Section 11. Theorem 26.1 relates the limiting area measure to the first meeting of two paths. Sections 27–28 address the change of measure and the identification of Brownian increments. Section 29 identifies the kernel up to a change of scale.
+- **Why should the scales agree along different subsequences?** In the argument for Proposition 2.2, (35.14) estimates the contribution of [separated intervals](#separated-and-adjacent-intervals). The comparison on adjacent intervals leads to four coefficients in Section 36. Section 39 eliminates them to obtain an estimate that is summable over successive doublings.
 
 ### Products of transfer matrices
 
@@ -75,9 +92,9 @@ Z_{s,t}&=T_s\cdots T_{t-1}.
 
 For nonnegative vectors $a,b$ of finite support the partition function with these boundary weights is $`a^{\mathsf T}Z_{s,t}b`$, as in [Mu, Saberi, Moessner, and Kardar](https://doi.org/10.1103/cf3y-67f4). Summing over the position at an intermediate row $u$ gives $`Z_{s,t}=Z_{s,u}Z_{u,t}`$. Thus one product gives the partition functions for all choices of the boundary data.
 
-This observation suggested a formulation of the problem related to [Wigner's question](https://doi.org/10.1137/1009001) on the approximation of an operator on Hilbert space by finite random matrices. For Wigner matrices the [first author](https://arxiv.org/abs/2610.35808) proved convergence in distribution of the resolvents of the rescaled Lanczos matrices at the spectral edge to the resolvent of the stochastic Airy operator. The operator limit gives the joint limit of the eigenvalues and eigenfunctions.
+This observation suggested a formulation of the problem related to [Wigner's question](https://doi.org/10.1137/1009001) on the approximation of an operator on Hilbert space by finite random matrices. For Wigner matrices [Kwak](https://arxiv.org/abs/2610.35808) proved convergence in distribution of the resolvents of the rescaled Lanczos matrices at the spectral edge to the resolvent of the stochastic Airy operator. The operator limit gives the joint limit of the eigenvalues and eigenfunctions.
 
-For the polymer we were led to consider the action of the same product on several initial profiles. In logarithmic coordinates, after centering and rescaling, the limiting action for $`s<t`$ is
+For the polymer, consider the action of the same product on several initial profiles. In logarithmic coordinates, after centering and rescaling, the limiting action for $`s<t`$ is
 
 ```math
 (\mathcal T_{s,t}h)(y)
@@ -101,7 +118,7 @@ Varying $c$ and $z$ thus recovers the joint distribution of the two landscape va
 
 The replica Bethe ansatz calculations of [Kardar](https://doi.org/10.1016/0550-3213%2887%2990203-3) and [Emig and Kardar](https://arxiv.org/abs/cond-mat/0101247) suggested examining the sites visited by several paths. Indeed, in the expansion of an integer moment of the partition function, a site visited by $k$ replicas contributes $`\mathbb E e^{k\beta\xi}`$. Under our assumptions this expectation may be infinite even for $k=1$.
 
-What we found useful in [Mu, Saberi, and Kardar](https://arxiv.org/abs/2608.03730) is that a single product of transfer matrices already contains information about several polymers. Its entries are the partition functions for one path, and its minors are the partition functions for families of disjoint paths. We can therefore study intersections by first normalizing the path weights in a fixed environment.
+As in [Mu, Saberi, and Kardar](https://arxiv.org/abs/2608.03730), a single product of transfer matrices already contains information about several polymers. Its entries are the partition functions for one path, and its minors are the partition functions for families of disjoint paths. We can therefore study intersections by first normalizing the path weights in a fixed environment.
 
 Consider, for example, two steps with all path weights equal to one. Take initial columns $0,1$ and terminal columns $1,2$, in this order.
 
@@ -127,7 +144,7 @@ In general, conditional on the environment, take independent polymer paths betwe
 \end{aligned}
 ```
 
-In Figure 1 this probability is $3/4$. [De Luca and Le Doussal](https://doi.org/10.1103/PhysRevE.92.040102) used the continuum analogue in a replica Bethe ansatz calculation of the crossing probability. In our argument the probability of no meeting occurs as a factor in a Jacobian.
+In Figure 1 this probability is $3/4$. [De Luca and Le Doussal](https://doi.org/10.1103/PhysRevE.92.040102) used the continuum analogue in a replica Bethe ansatz calculation of the crossing probability. In (11.7) the probability of no meeting occurs as a factor in a Jacobian.
 
 <details>
 <summary>Minors of a product</summary>
@@ -366,7 +383,7 @@ m_h+\lambda_h(y-x)+s_h G(x/w_h,y/w_h).
 
 We choose the centering $`m_h`$, slope $`\lambda_h`$, height $`s_h`$ and width $`w_h`$ by equating four expectations (Definition 32.2). After division of the heights by $S(h)$ we apply two smooth functions $`\phi_1,\phi_2`$ at the column nearest zero and $`\phi_1`$ at each of the columns nearest $`\pm W(h)`$. Their derivatives are nonnegative and supported in disjoint ordered intervals. We shall see why a correction to the slope enters even after subtraction of the tangent plane to the shape.
 
-*Cancellation in an ordered product.* A second motivation from the first author's [work on random matrices](https://arxiv.org/pdf/2610.35808v1#page=44) was the comparison of integrated potentials of Jacobi matrices. There the first variation of the diagonal entry at index $j+1$ has the form $`C_{j+1}-C_j`$, with $`C_0=0`$. The variation of the sum of the first $K$ entries is therefore $`C_K`$. Estimating the absolute value of each variation before summing loses this cancellation.
+*Cancellation in an ordered product.* A related example in Kwak's [work on random matrices](https://arxiv.org/pdf/2610.35808v1#page=44) concerns the integrated potentials of Jacobi matrices. There the first variation of the diagonal entry at index $j+1$ has the form $`C_{j+1}-C_j`$, with $`C_0=0`$. The variation of the sum of the first $K$ entries is therefore $`C_K`$. Estimating the absolute value of each variation before summing loses this cancellation.
 
 <details>
 <summary>Variations of Jacobi coefficients and ordered matrix products</summary>
@@ -687,15 +704,33 @@ Monotonicity extends this limit to real $`h\to\infty`$. Every sufficiently small
 
 </details>
 
-For comparison, in the notation of Bou-Rabee, Yang, and Zhang, with one lattice step per unit of time in DLPP, $`\lambda=-f''(v)=1/(2\Gamma)`$ and $`D=\chi`$. The agreement of the normalizations follows from
+In the notation of the [work on log-concave distribution functions](#related-work), with one lattice step per unit of time in DLPP, $`\lambda=-f''(v)=1/(2\Gamma)`$ and $`D=\chi`$. The agreement of the normalizations follows from
 
 ```math
 \frac{D^2}{2\lambda}=s_\infty^3,
 \qquad \frac{2D}{\lambda^2}=w_\infty^3.
 ```
 
-The proofs of Propositions 2.1 and 2.2 are completed in Sections 29 and 39, respectively. Rescaling the limiting kernel by the two constants gives the standard directed landscape. Section 40 deduces the main convergence theorems. In particular the one-point distribution at unit time and zero displacement is the GUE Tracy–Widom distribution.
+The arguments for Propositions 2.1 and 2.2 conclude in Sections 29 and 39, respectively. Rescaling the limiting kernel by the two constants gives the standard directed landscape. Section 40 deduces the main convergence theorems. In particular the one-point distribution at unit time and zero displacement is the GUE Tracy–Widom distribution.
 
-## Subsequent revisions
+## Correspondence
 
-In subsequent revisions we will improve the exposition and clarify the structure of the proof. In particular, we will explain in more detail how the estimates used to identify subsequential limits enter the comparison of products. We will also make available a shorter note for probabilists. We welcome comments and corrections on the present draft.
+We welcome comments and corrections. Please also let us know of independent proofs, verifications or expositions so that we can acknowledge and cite them directly.
+
+- [Hyung-Gil Kwak](mailto:hyunggilkwak581@gmail.com)
+- [Yuxuan Zong](mailto:yxzong25@stu.pku.edu.cn), School of Mathematical Sciences, Peking University, Beijing, China
+
+## Citation
+
+Please cite the manuscript by title and date. The bibliographic note credits Hyung-Gil Kwak and Yuxuan Zong for directing the investigation and formulating the questions put to the models.
+
+```bibtex
+@misc{strong-kpz-polymer-dlpp-20261219,
+  key          = {Strong KPZ universality},
+  title        = {Strong {KPZ} universality for directed polymers and last-passage percolation},
+  year         = {2026},
+  howpublished = {\url{https://github.com/hyunggilkwak581-ship-it/Strong-KPZ-Universality}},
+  note         = {Only AI models have checked the proofs. Research direction and
+                  prompts by H.-G. Kwak and Y. Zong. Version of 19 December 2026}
+}
+```
