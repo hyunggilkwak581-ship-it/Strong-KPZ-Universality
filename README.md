@@ -13,7 +13,7 @@ Give each site of the square lattice an independent copy of a nonconstant real r
 | Model | Value between two endpoints | Directions in [Theorem 1.1](Polymer_DLPP.pdf#page=11) |
 | --- | --- | --- |
 | Directed polymer | $\log\sum_{\pi}\exp(\beta E(\pi))$ | The diagonal, at each fixed inverse temperature $\beta\gt 0$ |
-| Directed last-passage percolation (DLPP) | $\max_\pi E(\pi)$ | Interior directions $(v,1-v)$ with $f(v)\lt \operatorname{ess}\sup\xi$ |
+| Directed last-passage percolation (DLPP) | $\max_\pi E(\pi)$ | Interior directions $(v,1-v)$ with $f(v)\lt \mathrm{ess}\sup\xi$ |
 
 Here $f(v)$ is the limiting passage time per step. The theorem assumes $\mathbb E|\xi|^p\lt \infty$ for every $0\lt p\lt 6$. It allows atoms and does not require an exponential moment. The convergence is in law, locally uniformly in both endpoints with strictly increasing times. [Theorem 1.5](Polymer_DLPP.pdf#page=14) gives the coupled KPZ fixed points.
 
