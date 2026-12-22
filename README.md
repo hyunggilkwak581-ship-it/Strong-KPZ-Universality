@@ -53,11 +53,7 @@ One may replace $J(n)$ by $\mathbb E|Z_n^\circ-\mathbb E Z_n^\circ|$. Either con
 <details>
 <summary>Initial profiles, stationary heights and paths</summary>
 
-For the initial data of [Theorem 1.5](Polymer_DLPP.pdf#page=14) the limiting height at $(y,t)$ is
-
-```math
- \sup_x\{h(x)+\mathcal L(x,s;y,t)\}.
-```
+For the initial data of [Theorem 1.5](Polymer_DLPP.pdf#page=14) the limiting height at $(y,t)$ is $\sup_x (h(x)+\mathcal L(x,s;y,t))$.
 
 For deterministic $s$ and $h$ independent of the future landscape, this is the KPZ fixed point. A single landscape gives the joint evolution from different initial profiles. [Theorem 31.1](Polymer_DLPP.pdf#page=192) gives joint convergence of the stationary height and the kernel. At a fixed time the limiting spatial profile, pinned at zero, has the law of $\sqrt{2}B$ for standard two-sided Brownian motion $B$.
 
@@ -110,16 +106,11 @@ Here $W_1$ is the Wasserstein distance of order one for the supremum norm. In pa
 <details>
 <summary>The conditional comparison in Section 28</summary>
 
-For two starts $j$ columns apart, keep the row index in the area formula. Shifting the terminal profile by one column and subtracting the slope gives the [measure in (26.1)](Polymer_DLPP.pdf#page=142), of total mass $d_j/2$. Adding one to every terminal height instead gives, after normalization, a [probability measure](Polymer_DLPP.pdf#page=146) whose marginal on the weights is their original law. At each scale reveal the weights outside a box containing the marked site, as in [Lemma 28.4](Polymer_DLPP.pdf#page=156).
+For two starts $j$ columns apart, keep the row index in the area formula. Adding one to every terminal height gives, after normalization, a [probability measure](Polymer_DLPP.pdf#page=146) with the original marginal law of the weights. Shifting the terminal profile by one column and subtracting the slope gives the [measure in (26.1)](Polymer_DLPP.pdf#page=142), of total mass $d_j/2$. At each scale reveal the weights outside a box containing the marked site, as in [Lemma 28.4](Polymer_DLPP.pdf#page=156).
 
-Write $g$ for the increase in the difference of the two entrance profiles across a fixed interval and $\pi(e)$ for the conditional probability of the event in [(28.32)](Polymer_DLPP.pdf#page=165). [Proposition 28.6, p. 166](Polymer_DLPP.pdf#page=166) bounds the mass of the refinements passing its tests by $C(g+R^{-D_1})\pi(e)$. For $g\ge R^{-B_0}$ take $D_1\ge B_0$. [Proposition 28.10, p. 173](Polymer_DLPP.pdf#page=173) gives a common test for the two measures. Their accepted masses $u_0,v_0$ satisfy
+Write $g$ for the increase in the difference of the two entrance profiles across a fixed interval and $\pi(e)$ for the conditional probability of the event in [(28.32)](Polymer_DLPP.pdf#page=165). [Proposition 28.6, p. 166](Polymer_DLPP.pdf#page=166) bounds the mass of the refinements passing its tests by $C(g+R^{-D_1})\pi(e)$. For $g\ge R^{-B_0}$ take $D_1\ge B_0$. [Proposition 28.10, p. 173](Polymer_DLPP.pdf#page=173) gives a common test for the two measures. Write $u_0$ for the accepted mass for the vertical shift and $v_0$ for the horizontal shift. Then $u_0\ge c g\pi(e)$ and
 
-```math
- \begin{aligned}
- u_0&\ge c g\pi(e),\\
- |v_0-q_{\ast}u_0|&\le C R^{-D_2}(u_0+v_0).
- \end{aligned}
-```
+$|v_0-q_{\ast}u_0|\le C R^{-D_2}(u_0+v_0).$
 
 Thus the upper and lower bounds contain the same factor $g\pi(e)$, however small $\pi(e)$ may be. At a given level $q_{\ast}$ is the same in two independent experiments. At the [first level at which both succeed](Polymer_DLPP.pdf#page=157), the common ratio cancels when we compare the two products of masses. [Section 28.22](Polymer_DLPP.pdf#page=175) first compares $X$ on $[-N,N]$ with Brownian motion of variance rate $d_N$. For $N\le N'\le 2N$, both approximations estimate $\mathbb E|X_N|$. Since $\mathbb E|B_d(N)|=\sqrt{2dN/\pi}$, they give $|\sqrt{d_N}-\sqrt{d_{N'}}|\le C N^{-c}$. Summing over successive doublings yields a single limit $\chi$.
 
@@ -151,11 +142,7 @@ Localize the evolution to paths within $rW(T)$ of their characteristic and put $
 
 ![The two intervals have duration T. The gain at zero uses the central region. The changes at minus k and k use the two outer regions and independent Brownian increments.](increments.svg)
 
-Let $U=B(k)-B(-k)$ and $V=Y(k)-Y(-k)$. Then $\Delta=V-U$ is the difference of the gains at $k$ and $-k$, so $\mathbb E\Delta=0$. Split $U=U_c+U_o$ at the two dashed lines. The pair $(g(Y),U_c)$ is independent of $(\Delta,U_o)$. Expanding $V^2-U^2$ gives [the cancellation](Polymer_DLPP.pdf#page=190)
-
-```math
- \mathrm{Cov}\big(g(Y),V^2-U^2\big)=0 .
-```
+Let $U=B(k)-B(-k)$ and $V=Y(k)-Y(-k)$. Then $\Delta=V-U$ is the difference of the gains at $k$ and $-k$, so $\mathbb E\Delta=0$. Split $U=U_c+U_o$ at the two dashed lines. The pair $(g(Y),U_c)$ is independent of $(\Delta,U_o)$. Expanding $V^2-U^2$ now gives $\mathrm{Cov}(g(Y),V^2-U^2)=0$, as in [(30.4)](Polymer_DLPP.pdf#page=190).
 
 We may therefore use the increment on the intermediate row in the covariance for the second interval. [Equation (30.3)](Polymer_DLPP.pdf#page=190) estimates the cost of replacing that profile, pinned at zero, by Brownian motion.
 
@@ -179,16 +166,7 @@ In [Sections 30–39](Polymer_DLPP-2026-12-14.pdf#page=302) we compared products
 <details>
 <summary>The four products in the first version</summary>
 
-For a fixed test function let $V_{i,j}$ be the change of its expectation when the reference laws on intervals $i,\ldots,j$ are replaced by the lattice laws. The difference
-
-```math
- \begin{aligned}
- D_{ij}={}&V_{i,j}-V_{i+1,j}\\
-          &-V_{i,j-1}+V_{i+1,j-1}
- \end{aligned}
-```
-
-varies the laws at the two ends. When $j\ge i+2$, all four products use the lattice law at $i+1$. This allows the profiles arriving from the right to be coupled before sampling the factor at $i$. See [Figure 9, p. 375](Polymer_DLPP-2026-12-14.pdf#page=375).
+For a fixed test function let $V_{i,j}$ be the change of its expectation when the reference laws on intervals $i,\ldots,j$ are replaced by the lattice laws. Take the difference $\delta_i(j)=V_{i,j}-V_{i+1,j}$ at the left endpoint. A second difference $D_{ij}=\delta_i(j)-\delta_i(j-1)$ varies the law at the right endpoint. When $j\ge i+2$, all four products use the lattice law at $i+1$. This allows the profiles arriving from the right to be coupled before sampling the factor at $i$. See [Figure 9, p. 375](Polymer_DLPP-2026-12-14.pdf#page=375).
 
 ![Four products with alternating signs. The two end factors vary, whereas every intervening factor has the same lattice law in all four products.](blocks.svg)
 
