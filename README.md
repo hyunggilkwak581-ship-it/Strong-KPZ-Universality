@@ -235,7 +235,7 @@ The relation $S(2T)/S(T)\to 2^{1/3}$ would also hold for $S(T)=T^{1/3}\log T$. T
 Start with an independent Brownian motion $B_\chi$ and add the linear function $x\mapsto zx$. Let $C_T$ be the second derivative at $z=0$ of the expected height at the origin after time $T$. Write $Y_T$ for this height at zero drift. If $[-L,L]$ contains all possible input columns and $U=B_\chi(L)-B_\chi(-L)$, the law with drift $z$ has density $\exp(zU/\chi-Lz^2/\chi)$ with respect to the law without drift. Differentiation gives
 
 ```math
- C_T=\chi^{-2}\operatorname{Cov}(Y_T,U^2).
+ C_T=\chi^{-2}\mathrm{Cov}(Y_T,U^2).
 ```
 
 The limit just identified gives $C_T/S(T)^3\to2$. For two successive intervals of length $T$, the estimate needed is
@@ -255,7 +255,7 @@ Write $B$ for the initial profile, $Y$ for the intermediate one and $g(Y)$ for t
 
 Split $U=U_c+U_o$ at the dashed lines. The pair $(g(Y),U_c)$ is independent of $(\Delta,U_o)$ since the gains are unchanged by adding a constant and the regions use disjoint weights and Brownian increments. Expanding $V^2-U^2=2U_c\Delta+2U_o\Delta+\Delta^2$ gives
 
-$\operatorname{Cov}(g(Y),V^2-U^2)=0.$
+$\mathrm{Cov}(g(Y),V^2-U^2)=0.$
 
 Thus the covariance for the second gain can be computed with the increment of the intermediate profile. By [stationarity and the Brownian approximation](Polymer_DLPP.pdf#page=190) this profile, pinned at zero, can be coupled to Brownian motion independently of the second interval. Including the cost of restricting the paths gives [(30.5)](Polymer_DLPP.pdf#page=190).
 
