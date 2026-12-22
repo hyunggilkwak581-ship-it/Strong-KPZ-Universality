@@ -12,26 +12,25 @@ Give each site of the square lattice an independent copy of a nonconstant real r
 
 | Model | Value between two endpoints | Directions in [Theorem 1.1](Polymer_DLPP.pdf#page=11) |
 | --- | --- | --- |
-| Directed polymer | $\log\sum_{\pi}\exp(\beta E(\pi))$ | The diagonal, at each fixed inverse temperature $\beta>0$ |
-| Directed last-passage percolation (DLPP) | $\max_\pi E(\pi)$ | Interior directions $(v,1-v)$ with $f(v)<\operatorname{ess\,sup}\xi$ |
+| Directed polymer | $\log\sum_{\pi}\exp(\beta E(\pi))$ | The diagonal, at each fixed inverse temperature $\beta\gt 0$ |
+| Directed last-passage percolation (DLPP) | $\max_\pi E(\pi)$ | Interior directions $(v,1-v)$ with $f(v)\lt \operatorname{ess}\sup\xi$ |
 
-Here $f(v)$ is the limiting passage time per step. The theorem assumes $\mathbb E|\xi|^p<\infty$ for every $0<p<6$. It allows atoms and does not require an exponential moment. The convergence is in law, locally uniformly in both endpoints with strictly increasing times. [Theorem 1.5](Polymer_DLPP.pdf#page=14) gives the coupled KPZ fixed points.
+Here $f(v)$ is the limiting passage time per step. The theorem assumes $\mathbb E|\xi|^p\lt \infty$ for every $0\lt p\lt 6$. It allows atoms and does not require an exponential moment. The convergence is in law, locally uniformly in both endpoints with strictly increasing times. [Theorem 1.5](Polymer_DLPP.pdf#page=14) gives the coupled KPZ fixed points.
 
-The weaker hypothesis $\mathbb P(|\xi|>u)=O(u^{-\rho})$ for some $5<\rho\le 6$ gives the DLPP conclusion for Lebesgue almost every such direction by [Corollary 1.3](Polymer_DLPP.pdf#page=13). At a prescribed direction the argument needs an additional condition.
+The weaker hypothesis $\mathbb P(|\xi|\gt u)=O(u^{-\rho})$ for some $5\lt \rho\le 6$ gives the DLPP conclusion for Lebesgue almost every such direction by [Corollary 1.3](Polymer_DLPP.pdf#page=13). At a prescribed direction the argument needs an additional condition.
 
 ## What can a single endpoint tell us?
 
 Write $Z_n^\circ$ for the value from $(0,0)$ to $(n,n)$ in either model. Forcing the path through the midpoint of the doubled square gives mean $2\mathbb E Z_n^\circ$. Dropping this constraint cancels the linear centering in the difference of the means.
 
-Under the weaker tail hypothesis above, with the same restriction on the DLPP direction, [Theorem 33.1](Polymer_DLPP.pdf#page=220) gives the following criterion on the diagonal. Convergence of the field is equivalent to the existence of $c>0$ and $\alpha>1/(\rho-2)$ such that
+Under the weaker tail hypothesis above, with the same restriction on the DLPP direction, [Theorem 33.1](Polymer_DLPP.pdf#page=220) gives the following criterion on the diagonal. Convergence of the field is equivalent to the existence of $c\gt 0$ and $\alpha\gt 1/(\rho-2)$ such that, for all sufficiently large dyadic $n$,
 
 ```math
 \mathbb E Z_{2n}^\circ-2\mathbb E Z_n^\circ
-   \ge c n^\alpha
-   \qquad\text{for all sufficiently large dyadic } n.
+   \ge c n^\alpha .
 ```
 
-For the full field a necessary tail condition is $u^5\mathbb P(|\xi|>u)\to0$ by [Proposition 3.4](Polymer_DLPP.pdf#page=20). Whether this alone suffices under the directional assumptions is open here. [Section 36](Polymer_DLPP.pdf#page=236) constructs examples with a finite fifth absolute moment and no higher absolute moment.
+For the full field a necessary tail condition is $u^5\mathbb P(|\xi|\gt u)\to0$ by [Proposition 3.4](Polymer_DLPP.pdf#page=20). Whether this alone suffices under the directional assumptions is open here. [Section 36](Polymer_DLPP.pdf#page=236) constructs examples with a finite fifth absolute moment and no higher absolute moment.
 
 ## Two paths in a fixed environment
 
@@ -39,13 +38,17 @@ Take two steps with all path weights equal to one. The initial columns are $0,1$
 
 ![The four pairs of intermediate columns are (0,1), (0,2), (1,1) and (1,2). Only (1,1) gives a meeting.](paths.svg)
 
-There are four equally likely pairs. Three are disjoint. For the matrix of partition functions this reads
+There are four equally likely pairs. Three are disjoint. With rows and columns indexed in increasing order, the matrix of partition functions is
 
 ```math
-Z=\begin{pmatrix}2&1\\1&2\end{pmatrix},
-\qquad
+Z=\begin{pmatrix}2&1\\1&2\end{pmatrix}.
+```
+
+Thus the probability of disjoint paths is
+
+```math
 \mathbb P(\text{no meeting}\mid \xi)
-=\frac{\det Z}{Z_{11}Z_{22}}
+=\frac{\det Z}{Z_{11} Z_{22}}
 =\frac34 .
 ```
 
